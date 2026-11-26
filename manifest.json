@@ -2,7 +2,7 @@
   "name": "Ide Kreatifa",
   "short_name": "IdeKreatifa",
   "id": "https://app.idekreatifa.com/",
-  "start_url": "https://app.idekreatifa.com/",
+  "start_url": "https://app.idekreatifa.com/?m=0",
   "scope": "https://app.idekreatifa.com/",
   "display": "standalone",
   "background_color": "#ffffff",
